@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------------------
+# Monitor de sentimiento en noticias financieras
+# Dependencias del proyecto (Python 3.11+)
+# Instalación: pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# --- Datos y cálculo numérico ------------------------------------------------
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.13
+statsmodels>=0.14
+
+# --- Noticias y mercados -----------------------------------------------------
+feedparser>=6.0.11
+requests>=2.31
+yfinance>=0.2.40
+
+# --- Procesamiento de lenguaje natural (Hugging Face) ------------------------
+# transformers + torch descargan los pesos del modelo la primera vez que se usa
+# el analizador. Si no hay conexión, el proyecto funciona con el backend léxico.
+transformers>=4.46,<6
+torch>=2.2
+
+# --- Dashboard ---------------------------------------------------------------
+streamlit>=1.50
+plotly>=5.22
+
+# --- Pruebas -----------------------------------------------------------------
+pytest>=7.4

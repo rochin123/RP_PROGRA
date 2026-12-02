@@ -1,0 +1,84 @@
+# ---------------------------------------------------------------------------
+# .gitignore — Monitor de sentimiento en noticias financieras
+# ---------------------------------------------------------------------------
+
+# --- Entornos virtuales ------------------------------------------------------
+venv/
+.venv/
+env/
+env.bak/
+venv.bak/
+
+# --- Temporales locales ------------------------------------------------------
+.tmp/
+tmp*/
+pytest-cache-files-*/
+*.log
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Pruebas y cobertura -----------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# --- Jupyter -----------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Caché local de modelos y datos descargados ------------------------------
+# Los datos NO se versionan: se regeneran con `python -m src.pipeline`.
+# Se conservan las carpetas mediante los archivos .gitkeep.
+data/raw/*
+data/processed/*
+data/cache/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/cache/.gitkeep
+
+# Caché de Hugging Face descargada dentro del proyecto (si se usa)
+.cache/
+models/
+
+# --- Streamlit ---------------------------------------------------------------
+.streamlit/secrets.toml
+
+# --- Sistema operativo e IDE -------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- Credenciales ------------------------------------------------------------
+# Este proyecto no necesita credenciales, pero se excluye cualquier archivo
+# local con secretos por seguridad.
+.env
+.env.*
+!.env.example
+secrets.toml
