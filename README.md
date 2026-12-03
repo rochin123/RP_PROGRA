@@ -76,8 +76,11 @@ Explicación (Gisela)
 
 
 La información sale de las siguientes referencias:
+
 •	Expansión México, que pone las noticias.
+
 •	Yahoo Finance, que pone los números de la bolsa.
+
 •	Un modelo de IA entrenado con temas financieros en español, que es el que juzga el tono.
 
 
