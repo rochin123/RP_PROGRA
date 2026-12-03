@@ -1,12 +1,12 @@
 # Monitor de Sentimientos ante noticias financieras
 
->*Resumen*(Estrella):
+>*Resumen (Estrella):*
 
-Es una app interactiva hecha en **Python** que analiza el tono de las noticias financieras de Expansión México **(positivas, negativas o neutrales)** coincide con los movimientos cotidianos en la bolsa. Usa inteligencia artificial para leer titulares, los compara con los precios del mercado y muestra graficas fáciles de explorar en una pantalla. Su fin es aprender y explorar datos, no dar consejos de inversión.
+Es una app interactiva hecha en **Python** que analiza el tono de las noticias financieras de Expansión México **(positivas, negativas o neutrales)** coincide con los movimientos cotidianos en la bolsa. Usa inteligencia artificial para leer titulares, los compara con los precios del mercado y muestra gráficas fáciles de explorar en una pantalla. Su fin es aprender y explorar datos, no dar consejos de inversión.
 
->*Problema:(Estrella)*
+>*Problema (Estrella):*
 
-En si nuestra idea es simple es ver cuando hay malas noticias baja la bolsa, pero en la practica se presentan varios tropiezos:
+En sí, nuestra idea es simple; es ver cuando hay malas noticias baja la bolsa, pero en la práctica se presentan varios tropiezos:
 
 •	**Confundir coincidencia con causa** – Que colinden una noticia y una caída pasen el mismo día no significa que una sea causa de la otra. A veces el mercado cae por tasas de interés, inflación o miedo global, o a veces la caída ocurre primero y salen los titulares negativos.
 
@@ -30,7 +30,7 @@ También compara poniendo calificación a cada día, de -1(puras malas) a +1 (pu
 Ejemplo: si en un día hay 6 noticias positivas, 2 negativas y 2 neutrales, el tono es (6 − 2) / 10 = +0.4, o sea, más bien optimista.
 
 
->*Instrucciones de instalación (Gisela)*
+>*Instrucciones de instalación (Gisela): *
 
 1-	Descargar el repositorio como archivo zip.
 
