@@ -31,6 +31,7 @@ Ejemplo: si en un día hay 6 noticias positivas, 2 negativas y 2 neutrales, el t
 
 
 >*Instrucciones de instalación (Gisela)*
+
 1-	Descargar el repositorio como archivo zip.
 
 2-	Descomprimir el archivo zip en una carpeta de tu computadora.
