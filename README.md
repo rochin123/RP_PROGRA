@@ -84,7 +84,11 @@ Feedparcer para que organizara los datos de los RSS.
 
 Date time para la organización de fechas 
 
-Una vez que definimos los datos generamos el prompt para que Deepseek generara la aplicación. El prompt que metimos a Deepseek fue el siguiente:
+Una vez que definimos los datos generamos el prompt para que Deepseek generara la aplicación. 
+
+
+*>EL PROMPT QUE METIMOS A DEEPSEEK FUE EL SIGUIENTE:* 
+
 
 # ROL Y OBJETIVO
 
