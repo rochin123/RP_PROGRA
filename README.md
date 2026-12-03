@@ -87,7 +87,7 @@ Date time para la organización de fechas
 Una vez que definimos los datos generamos el prompt para que Deepseek generara la aplicación. 
 
 
-*>EL PROMPT QUE METIMOS A DEEPSEEK FUE EL SIGUIENTE:* 
+>*EL PROMPT QUE METIMOS A DEEPSEEK FUE EL SIGUIENTE:* 
 
 
 # ROL Y OBJETIVO
